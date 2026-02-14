@@ -1,0 +1,24 @@
+{
+  "start": {
+    "description": "You are standing outside a dark cave.",
+    "options": [
+      { "text": "Enter the cave", "next": "cave" },
+      { "text": "Leave and go home", "next": "home" }
+    ]
+  },
+  "cave": {
+    "description": "Inside the cave, you see a treasure chest.",
+    "options": [
+      { "text": "Open the chest", "next": "treasure" },
+      { "text": "Run outside", "next": "start" }
+    ]
+  },
+  "treasure": {
+    "description": "You found gold! You win!",
+    "options": []
+  },
+  "home": {
+    "description": "You went home safely. Game Over.",
+    "options": []
+  }
+}
